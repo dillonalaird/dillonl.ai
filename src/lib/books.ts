@@ -15,8 +15,7 @@ export type BookSection = {
  * point in the list.
  */
 export type BookPart =
-  | { kind: "text"; markdown: string }
-  | { kind: "series"; section: BookSection };
+  { kind: "text"; markdown: string } | { kind: "series"; section: BookSection };
 
 const booksDirectory = join(process.cwd(), "_books");
 const SERIES_LINE = /^[ \t]*([\w-]+)\.md[ \t]*$/gm;
@@ -76,4 +75,39 @@ export function getBookShelf() {
     ),
   );
   return shelf.filter((s) => !nested.has(s.slug));
+}
+
+/** One entry per bolded title line, counting any linked series. */
+export function countEntries(section: { parts: BookPart[] }) {
+  return section.parts.reduce(
+    (n, p) =>
+      n +
+      ((p.kind === "text" ? p.markdown : p.section.content).match(/^\*\*/gm)
+        ?.length ?? 0),
+    0,
+  );
+}
+
+export type BookEntry = {
+  title: string;
+  by: string;
+  years: string;
+  note: string;
+};
+
+/**
+ * Reads "**Dune** By Frank Herbert (1965) - Loved it." into its parts.
+ * Paragraphs in any other shape come back as plain markdown strings.
+ */
+export function parseEntries(markdown: string): (BookEntry | string)[] {
+  return markdown
+    .split(/\n\s*\n/)
+    .map((block) => block.trim())
+    .filter(Boolean)
+    .map((block) => {
+      const m = block.match(
+        /^\*\*(.+?)\*\*\s*(?:by\s+)?(.*?)\s*(\([^()]*\d{3,4}[^()]*\))\s*[-–—:]?\s*([\s\S]*)$/i,
+      );
+      return m ? { title: m[1], by: m[2], years: m[3], note: m[4] } : block;
+    });
 }

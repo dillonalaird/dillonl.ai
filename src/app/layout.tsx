@@ -1,23 +1,13 @@
 import type { Metadata } from "next";
-import { Inter, Fraunces } from "next/font/google";
-import cn from "classnames";
 import SiteNav from "@/app/_components/site-nav";
 
-import "highlight.js/styles/atom-one-dark.css";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-display",
-});
-
 export const metadata: Metadata = {
-  title: `Dillon Laird`,
-  description: `Dillon Laird's Personal Website`,
-  openGraph: {
-    images: [],
-  },
+  metadataBase: new URL("https://dillonl.ai"),
+  title: "Dillon Laird",
+  description:
+    "Dillon Laird, researcher at Anthropic working on vision and multimodal models.",
 };
 
 export default function RootLayout({
@@ -30,19 +20,11 @@ export default function RootLayout({
       <head>
         <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
         <link rel="shortcut icon" href="/favicon/favicon.svg" />
-        <meta name="theme-color" content="#000" />
-        <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
+        <meta name="theme-color" content="#ffffff" />
       </head>
-      <body
-        className={cn(
-          inter.className,
-          inter.variable,
-          fraunces.variable,
-          "bg-[#f6f1e7] text-ink paper-grain dark:bg-slate-900 dark:text-slate-400",
-        )}
-      >
+      <body>
         <SiteNav />
-        <div className="min-h-screen">{children}</div>
+        {children}
       </body>
     </html>
   );

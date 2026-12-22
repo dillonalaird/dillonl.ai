@@ -3,59 +3,46 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import cn from "classnames";
 
 const items = [
   { label: "About", href: "/about" },
+  { label: "Writing", href: "/posts" },
   { label: "Books", href: "/books" },
-  { label: "Posts", href: "/posts" },
 ];
 
 export default function SiteNav() {
   const pathname = usePathname();
-  const [scrolled, setScrolled] = useState(false);
+  const [past, setPast] = useState(false);
 
+  // Once the painting has scrolled away, the menu gets a solid bar so text never runs under it.
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+    const update = () => {
+      const band = document.querySelector<HTMLElement>(".band, .strip");
+      setPast(!!band && window.scrollY > band.offsetHeight - 70);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, [pathname]);
 
   return (
-    <header
-      className={cn(
-        "fixed top-0 inset-x-0 z-50 transition-colors duration-500 ease-out",
-        scrolled
-          ? "bg-paper/85 backdrop-blur-sm text-ink shadow-[0_1px_0_rgba(43,42,38,0.08)]"
-          : "text-paper drop-shadow-[0_1px_6px_rgba(0,0,0,0.55)]",
-      )}
-    >
-      <div className="flex items-center justify-between px-6 md:px-12 py-5">
-        <Link href="/" className="font-display text-xl tracking-tight">
-          Dillon Laird
-        </Link>
-        <nav className="flex gap-5 md:gap-8 text-xs uppercase tracking-[0.25em]">
-          {items.map((item) => {
-            const active = pathname?.startsWith(item.href);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                aria-current={active ? "page" : undefined}
-                className={cn(
-                  "pb-1 border-b transition-colors duration-300",
-                  active
-                    ? "border-current"
-                    : "border-transparent opacity-60 hover:opacity-100",
-                )}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-        </nav>
-      </div>
+    <header className={past ? "top past" : "top"}>
+      <Link href="/">Dillon Laird</Link>
+      <nav aria-label="Main">
+        {items.map(({ label, href }) => (
+          <Link
+            key={href}
+            href={href}
+            aria-current={pathname?.startsWith(href) ? "page" : undefined}
+          >
+            {label}
+          </Link>
+        ))}
+      </nav>
     </header>
   );
 }
