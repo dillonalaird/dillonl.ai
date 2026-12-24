@@ -3,6 +3,8 @@ title: "Sci-Fi Books"
 excerpt: "Some of the more recent Sci-Fi books I have read that are not part of big series. Ordered by favorite or most recommended."
 ---
 
+children.md
+
 ender.md
 
 **A Fire Upon the Deep, A Deepness in the Sky** By Vernor Vinge (1992, 1999) - Loved the world building here, the concept of zones of thought is very novel and interesting. The group mind Tines take awhile to get used to but I enjoyed their story as well.
