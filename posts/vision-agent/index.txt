@@ -1,19 +1,16 @@
-5:"$Sreact.fragment"
-6:I[5684,["335","static/chunks/335-51a19184170d6ef9.js","185","static/chunks/app/layout-e7f87b2feba970a3.js"],"default"]
-7:I[7960,[],""]
-8:I[5625,[],""]
-a:I[8165,[],"OutletBoundary"]
-c:I[8165,[],"MetadataBoundary"]
-e:I[8165,[],"ViewportBoundary"]
-10:I[810,[],""]
-1:HL["/_next/static/media/af4bf8399d1aacdf-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-2:HL["/_next/static/media/e4af272ccee01ff0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-3:HL["/_next/static/css/e81c6b88fa2363ce.css","style"]
-4:HL["/_next/static/css/a23ec373e47c76a1.css","style"]
-0:{"P":null,"b":"dEimSEfdO3ZaBONHYrU3g","p":"","c":["","posts","vision-agent",""],"i":false,"f":[[["",{"children":["posts",{"children":[["slug","vision-agent","d"],{"children":["__PAGE__?{\"slug\":\"vision-agent\"}",{}]}]}]},"$undefined","$undefined",true],["",["$","$5","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e81c6b88fa2363ce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon/favicon.svg"}],["$","link",null,{"rel":"shortcut icon","href":"/favicon/favicon.svg"}],["$","meta",null,{"name":"theme-color","content":"#000"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml"}]]}],["$","body",null,{"className":"__className_f367f3 __variable_f367f3 __variable_eb41fe bg-[#f6f1e7] text-ink paper-grain dark:bg-slate-900 dark:text-slate-400","children":[["$","$L6",null,{}],["$","div",null,{"className":"min-h-screen","children":["$","$L7",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}]]}]]}]]}],{"children":["posts",["$","$5","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","segmentPath":["children","posts","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]]}],{"children":[["slug","vision-agent","d"],["$","$5","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","segmentPath":["children","posts","children","$0:f:0:1:2:children:2:children:0","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]]}],{"children":["__PAGE__",["$","$5","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a23ec373e47c76a1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":"$Lb"}]]}],{},null]},null]},null]},null],["$","$5","h",{"children":[null,["$","$5","QTAzDiITLmCOH_XktOwqS",{"children":[["$","$Lc",null,{"children":"$Ld"}],["$","$Le",null,{"children":"$Lf"}],["$","meta",null,{"name":"next-size-adjust"}]]}]]}]]],"m":"$undefined","G":["$10","$undefined"],"s":false,"S":true}
-11:I[7544,["333","static/chunks/app/posts/%5Bslug%5D/page-fe97a80b51be6979.js"],"PageLight"]
-12:T4dd3,<p>Vision Language Models (VLMs) such as GPT-4o and Claude-3.5 have done well and continue to improve at textual tasks but they still struggle with visual tasks. For example, let’s ask these VLMs to count the number of missing soda cans in this image:</p>
-<p><img src="/assets/blog/vision-agent/soda_cans.png" alt="soda cans"></p>
+2:"$Sreact.fragment"
+3:I[8719,["358","static/chunks/358-66aac0cf8c99dc6d.js","185","static/chunks/app/layout-53a2e81cdad32c48.js"],"default"]
+4:I[7960,[],""]
+5:I[5625,[],""]
+7:I[8165,[],"OutletBoundary"]
+9:I[8165,[],"MetadataBoundary"]
+b:I[8165,[],"ViewportBoundary"]
+d:I[810,[],""]
+1:HL["/_next/static/css/8c423ca5f81b7994.css","style"]
+0:{"P":null,"b":"spp1cMMVIw6RIm8Ii_MO6","p":"","c":["","posts","vision-agent",""],"i":false,"f":[[["",{"children":["posts",{"children":[["slug","vision-agent","d"],{"children":["__PAGE__?{\"slug\":\"vision-agent\"}",{}]}]}]},"$undefined","$undefined",true],["",["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/8c423ca5f81b7994.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon/favicon.svg"}],["$","link",null,{"rel":"shortcut icon","href":"/favicon/favicon.svg"}],["$","meta",null,{"name":"theme-color","content":"#ffffff"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]]}]]}]]}],{"children":["posts",["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","posts","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]]}],{"children":[["slug","vision-agent","d"],["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","posts","children","$0:f:0:1:2:children:2:children:0","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]]}],{"children":["__PAGE__",["$","$2","c",{"children":["$L6",null,["$","$L7",null,{"children":"$L8"}]]}],{},null]},null]},null]},null],["$","$2","h",{"children":[null,["$","$2","UivTCJ5b0zzOMO2GJ12bE",{"children":[["$","$L9",null,{"children":"$La"}],["$","$Lb",null,{"children":"$Lc"}],null]}]]}]]],"m":"$undefined","G":["$d","$undefined"],"s":false,"S":true}
+f:I[3358,["358","static/chunks/358-66aac0cf8c99dc6d.js","333","static/chunks/app/posts/%5Bslug%5D/page-3bd7956ea5947dd3.js"],""]
+e:T4fed,<p>Vision Language Models (VLMs) such as GPT-4o and Claude-3.5 have done well and continue to improve at textual tasks but they still struggle with visual tasks. For example, let’s ask these VLMs to count the number of missing soda cans in this image:</p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/soda_cans.png" alt="soda cans"></p>
 <h2>The Soda Can Puzzle Failure</h2>
 <p><strong>Claude-3.5 (tested on 1/1/2025):</strong></p>
 <blockquote>
@@ -65,14 +62,14 @@ The outer "border" layer of such a rectangle consists of:</p>
 </blockquote>
 <p>The soda cans are clearly a 5x7 grid with 4 missing cans. Both models not only get the answer wrong, but they also cannot identify the grid pattern. Furthermore, if you ask them to draw a box around each missing can, they will fail.</p>
 <h2>Overview</h2>
-<p>In this blog post we introduce <a href="https://va.landing.ai/agent">VisionAgent</a>, an agentic AI framework that can handle difficult visual tasks that require reasoning. In the first part we will introduce the overall agentic framework for VisionAgent and how it modularizes tool choice to pick the best visual tool for a task. In the second part we will show how we can update the model to use design patterns to solve particularly complex visual problems.</p>
+<p>In this blog post we introduce <a target="_blank" rel="noopener noreferrer" href="https://va.landing.ai/agent">VisionAgent</a>, an agentic AI framework that can handle difficult visual tasks that require reasoning. In the first part we will introduce the overall agentic framework for VisionAgent and how it modularizes tool choice to pick the best visual tool for a task. In the second part we will show how we can update the model to use design patterns to solve particularly complex visual problems.</p>
 <h2>An Agentic Approach to Visual Reasoning</h2>
 <p>To get started, let’s first consider how a human would solve the missing soda can problem. When I solve this task I first locate an empty-looking region in the soda can grid. I then locate cans near the empty region; in this case above and below the regions. To count the number of missing cans I form a sort of grid, so I can see there are 2 cans above the empty spot and therefore the empty spot must consist of 2 missing cans.</p>
-<p><img src="/assets/blog/vision-agent/soda_cans.png" alt="soda cans small"></p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/soda_cans.png" alt="soda cans small"></p>
 <p>Now VLMs are not good at localization, so they likely cannot find an empty-looking region like I did. Because they aren’t good at localization, they also cannot find the locations of the soda cans, but there are many tools that would be able to accomplish this task, such as CountGD. So the first task of the agent could be to find a tool that can locate soda cans.</p>
-<p><img src="/assets/blog/vision-agent/soda_can_dets.png" alt="soda cans dets"></p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/soda_can_dets.png" alt="soda cans dets"></p>
 <p>Given that the agent now has the locations of all the soda cans, it can use this information to construct a grid pattern over all the soda cans. Finally, given the soda can detections, and the full grid, it can simply check if each cell contains a soda can detection; if not, it can be counted as a missing can.</p>
-<table>
+<div class="tbl"><table>
 <thead>
 <tr>
 <th align="center">grid</th>
@@ -81,11 +78,11 @@ The outer "border" layer of such a rectangle consists of:</p>
 </thead>
 <tbody>
 <tr>
-<td align="center"><img src="/assets/blog/vision-agent/grid_image.png" alt=""></td>
-<td align="center"><img src="/assets/blog/vision-agent/all_dets.jpg" alt=""></td>
+<td align="center"><img loading="lazy" src="/assets/blog/vision-agent/grid_image.png" alt=""></td>
+<td align="center"><img loading="lazy" src="/assets/blog/vision-agent/all_dets.jpg" alt=""></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>From these steps you can start to see an <strong>agentic framework</strong> forming. We can break this down this into 3 main components:</p>
 <ol>
 <li><strong>Agentic Tool Selection and Subtasks</strong> - The overall problem gets divided into solvable subtasks. For instance, in our running example, the first subtask was formulated to detect soda cans, second subtask for constructing the grid pattern and the final subtask for matching detected soda cans to grid cells to find missing soda cans. For each subtask, optimal tool selection has to be performed agentically.</li>
@@ -93,7 +90,7 @@ The outer "border" layer of such a rectangle consists of:</p>
 <li><strong>Visual Design Patterns</strong> - Finally, since VLMs struggle at tasks that require visual reasoning, we need to give the agent a hint by telling it about a design pattern it can use to solve this problem. For example, suggesting that it construct a grid and use the grid to detect missing cans. We will cover this in detail in the next blog post.</li>
 </ol>
 <h2>Implementing a Visual Reasoning Agent</h2>
-<p>To implement this visual reasoning agent, we need to incorporate the three components mentioned above. Before we do that, however, we need a data structure that can handle both inputs to and outputs from these component–allowing the agent to observe and utilize them seamlessly. One way to achieve this is by borrowing the concept of an event stream from <a href="https://arxiv.org/abs/2407.16741">“Open Hands”</a>.</p>
+<p>To implement this visual reasoning agent, we need to incorporate the three components mentioned above. Before we do that, however, we need a data structure that can handle both inputs to and outputs from these component–allowing the agent to observe and utilize them seamlessly. One way to achieve this is by borrowing the concept of an event stream from <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2407.16741">“Open Hands”</a>.</p>
 <h3>Event Stream Data Structure</h3>
 <p>An <strong>event stream</strong> is a structure that:</p>
 <ul>
@@ -101,18 +98,18 @@ The outer "border" layer of such a rectangle consists of:</p>
 <li><strong>Dispatches</strong> actions (like calls to external tools)</li>
 <li><strong>Captures</strong> the results or observations of those actions</li>
 </ul>
-<p><img src="/assets/blog/vision-agent/event_stream.png" alt="event stream"></p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/event_stream.png" alt="event stream"></p>
 <p>In the diagram mentioned above, note that the box on the left includes <strong>USER</strong>, <strong>AGENT</strong>, and <strong>OBSERVATION</strong>. Each <strong>AGENT</strong> message can contain:</p>
 <ul>
 <li><code>&#x3C;thinking></code> tags for deciding what to do next,</li>
-<li><code>&#x3C;python></code> tags, reflecting the approach from the paper <a href="https://arxiv.org/abs/2402.01030">“Executable Code Actions Elicit Better LLM Agents"</a>. Giving the agent the ability to execute code (rather than just returning text/JSON) has been shown to improve performance. We let it run these Python snippets in a Jupyter notebook–like environment. We call this main agent the planner agent.</li>
+<li><code>&#x3C;python></code> tags, reflecting the approach from the paper <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2402.01030">“Executable Code Actions Elicit Better LLM Agents"</a>. Giving the agent the ability to execute code (rather than just returning text/JSON) has been shown to improve performance. We let it run these Python snippets in a Jupyter notebook–like environment. We call this main agent the planner agent.</li>
 </ul>
 <h3>Agentic Tool Selection and Subtasks</h3>
 <p>Having established the <strong>event stream</strong> and basic workflow, we can now discuss how to implement the three core components of our Agentic Framework. Referring back to the soda-can example:</p>
 <ol>
 <li><strong>Tool Selection for Detecting Soda Cans</strong> The first subtask is detecting the soda cans themselves. We delegate this to a specialized subagent—the tool choice agent—which has access to multiple object-detection tools. Its job is to run these tools on the image and pick the one that performs best for our current task. Since we use code as action, we might represent this by a function <code>get_tool_for_task(image, description)</code> that returns documentation (or references) for the chosen tool.</li>
 </ol>
-<p><img src="/assets/blog/vision-agent/tool_choice.png" alt="tool choice"></p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/tool_choice.png" alt="tool choice"></p>
 <p>The agent uses ‘get_tool_for_task’ to compare multiple detectors (OwlV2 and CountGD), automatically picking the one best suited for soda-can detection.</p>
 <ol start="2">
 <li><strong>Why Tool Choice Matters</strong> Selecting the correct tool is challenging, so we handle it in a dedicated tool choice agent. First, the agent interprets the prompt to determine what we’re detecting. It retrieves relevant tools and their documentation, writes code to test each tool on the image, and prints the outputs. A judge agent then compares these outputs to its own approximate prediction.</li>
@@ -136,7 +133,7 @@ grid = create_grid_pattern(detections)
 <p>The final component is <strong>visual design patterns</strong>. We implement this by giving the planner agent a special action called “suggestions,” which serves as a lookup for known design patterns relevant to our problem. The planner agent submits a prompt and image, receiving a 'visual design pattern' suggestion if a suitable one is available.</p>
 <h3>What are Visual Design Patterns?</h3>
 <p>Before we dive into the details of this component, it’s important to set some context. If you’ve ever worked on Visual AI projects, you’ll probably know that there are certain visual patterns in images and problems that you can identify and use to draw from a pool of techniques that can be used to solve those problems. Take for example the visual grid pattern and the corresponding design pattern of using an object detection model to construct a grid and identify missing objects. This same pattern actually pops up in many different situations:</p>
-<table>
+<div class="tbl"><table>
 <thead>
 <tr>
 <th align="center">egg carton</th>
@@ -145,23 +142,23 @@ grid = create_grid_pattern(detections)
 </thead>
 <tbody>
 <tr>
-<td align="center"><img src="/assets/blog/vision-agent/egg_carton.png" alt=""></td>
-<td align="center"><img src="/assets/blog/vision-agent/parking_lot.png" alt=""></td>
+<td align="center"><img loading="lazy" src="/assets/blog/vision-agent/egg_carton.png" alt=""></td>
+<td align="center"><img loading="lazy" src="/assets/blog/vision-agent/parking_lot.png" alt=""></td>
 </tr>
 <tr>
 <td align="center"><strong>housing development</strong></td>
 <td align="center"><strong>CPU pins</strong></td>
 </tr>
 <tr>
-<td align="center"><img src="/assets/blog/vision-agent/houses.png" alt=""></td>
-<td align="center"><img src="/assets/blog/vision-agent/pins.jpg" alt=""></td>
+<td align="center"><img loading="lazy" src="/assets/blog/vision-agent/houses.png" alt=""></td>
+<td align="center"><img loading="lazy" src="/assets/blog/vision-agent/pins.jpg" alt=""></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>So you can see how having a design pattern to solve one type of problem can be applied to many use cases.</p>
 <h3>Visual Design Pattern Implementation</h3>
 <p>To build the visual design pattern component we have labeled different images and user questions and their corresponding design patterns used to solve them. The component works by taking in the target image and a query, generated from the planner such as “How can I count the number of missing soda cans in this image?” The component then decides if the image and query meet one of the visual patterns we have labeled. If so, it retrieves the design pattern solution, which is a pseudocode solution on how to solve a problem containing that particular visual pattern. This is then returned back to the planner discussed in the previous blog post.</p>
-<p><img src="/assets/blog/vision-agent/design_patterns.png" alt="visual design patterns"></p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/design_patterns.png" alt="visual design patterns"></p>
 <p>For example:</p>
 <ul>
 <li>A user prompt might say, “Identify how many cans are missing in this regular grid.”</li>
@@ -207,17 +204,17 @@ largest_detections = [
 <p>The challenge with visual design patterns is feeding the planner the correct design patterns when solving a problem. Too many unncessarily design patterns can confuse it and if you don't get it the correct pattern it can lead to a failure.</p>
 <h2>Putting it All Together</h2>
 <p>Now that we have covered all 3 components: agentic tool selection and subtasks, composing subtasks and visual design patterns, how do they all work together? We give the planner agent a budget of 10 steps to make when trying to solve a problem, and we also give the planner the ability to use libraries like Matplotlib to plot and visualize results. This allows the planner to go down a path, decide it doesn’t like the results, and then backtrack and find a new path. For example, the planner could use the plan we have described in this blog to find soda cans, but after visualizing the results decide that CountGD did not do a good enough job. It can then backtrack and find a tool to filter the CountGD results such as SigLIP, and then start a new plan where it crops the CountGD objects and filters them with SigLIP to improve performance.</p>
-<p><img src="/assets/blog/vision-agent/back_tracking.png" alt="back tracking"></p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/back_tracking.png" alt="back tracking"></p>
 <p>With these components and agentic workflow in place we can now better reason about vision tasks.</p>
-<p>The approach we have taken with VisionAgent can be seen as program synthesis, a topic discussed in Francois Chollet’s <a href="https://arxiv.org/abs/1911.01547">On the Measure of Intelligence</a> paper, where an intelligent system generates a “program” that can be used to solve a task.</p>
-<p><img src="/assets/blog/vision-agent/measure_of_intelligence.png" alt="measure of intelligence"></p>
+<p>The approach we have taken with VisionAgent can be seen as program synthesis, a topic discussed in Francois Chollet’s <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1911.01547">On the Measure of Intelligence</a> paper, where an intelligent system generates a “program” that can be used to solve a task.</p>
+<p><img loading="lazy" src="/assets/blog/vision-agent/measure_of_intelligence.png" alt="measure of intelligence"></p>
 <p>Here, VisionAgent is the “Intelligent system” and the program it generates for a given task is the “Skill program”. Our tasks are different in the sense that they are vision problems so they do not produce a response or score. However, you can also think of our tasks as the human evaluating the VisionAgent solution, who can provide a response to VisionAgent if it does not perform the task correctly or evaluate it with a score</p>
 <h2>Conclusion</h2>
-<p>In this blog post we covered how to use visual design patterns to further enhance our agents visual reasoning skills. We can do all sorts of cool things with this in addition to just finding missing soda cans, such as tracking a queue ball in a pool game, or counting the number of smaller screws on a table. You can checkout the <a href="https://github.com/landing-ai/vision-agent">source code</a> <a href="https://github.com/landing-ai/vision-agent">https://github.com/landing-ai/vision-agent</a> if you want to play around with it for yourself. Here's a few more examples of what VisionAgent can do:</p>
+<p>In this blog post we covered how to use visual design patterns to further enhance our agents visual reasoning skills. We can do all sorts of cool things with this in addition to just finding missing soda cans, such as tracking a queue ball in a pool game, or counting the number of smaller screws on a table. You can checkout the <a target="_blank" rel="noopener noreferrer" href="https://github.com/landing-ai/vision-agent">source code</a> <a target="_blank" rel="noopener noreferrer" href="https://github.com/landing-ai/vision-agent">https://github.com/landing-ai/vision-agent</a> if you want to play around with it for yourself. Here's a few more examples of what VisionAgent can do:</p>
 <p><strong>Prompt:</strong> Count the number of missing soda cans and draw a bounding box around them.
-<img src="/assets/blog/vision-agent/missing_cans_viz.png" alt="missing cans"></p>
+<img loading="lazy" src="/assets/blog/vision-agent/missing_cans_viz.png" alt="missing cans"></p>
 <p><strong>Prompt:</strong> Count the smaller screws in the image.
-<img src="/assets/blog/vision-agent/screws_viz.png" alt="screws"></p>9:["$","main",null,{"children":[["$","$L11",null,{"id":"pathless"}],["$","div",null,{"className":"container mx-auto px-5","children":["$","article",null,{"className":"pt-28 md:pt-36 mb-32","children":[["$","h1",null,{"className":"font-display text-5xl md:text-7xl lg:text-8xl tracking-tight leading-tight md:leading-none mb-12 text-center md:text-left","children":"VisionAgent: An Agentic Approach for Complex Visual Reasoning"}],["$","div",null,{"className":"max-w-4xl mx-auto","children":["$","div",null,{"className":"markdown-styles_markdown__ORfR8","dangerouslySetInnerHTML":{"__html":"$12"}}]}]]}]}],["$","footer",null,{"className":"border-t border-ink/10","children":["$","div",null,{"className":"px-6 md:px-12 py-8 flex flex-col md:flex-row gap-2 justify-between text-[11px] uppercase tracking-[0.25em] text-black/40","children":[["$","span",null,{"children":"© 2026 Dillon Laird"}],["$","a",null,{"href":"/feed.xml","className":"hover:text-ink transition-colors","children":"RSS"}]]}]}]]}]
-f:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-d:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"VisionAgent: An Agentic Approach for Complex Visual Reasoning | Dillon Laird"}],["$","meta","2",{"name":"description","content":"Dillon Laird's Personal Website"}],["$","meta","3",{"property":"og:title","content":"VisionAgent: An Agentic Approach for Complex Visual Reasoning | Dillon Laird"}],["$","meta","4",{"property":"og:description","content":"Dillon Laird's Personal Website"}],["$","meta","5",{"property":"og:image","content":"http://localhost:3000/assets/blog/vision-agent/logo_dark.svg"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"VisionAgent: An Agentic Approach for Complex Visual Reasoning | Dillon Laird"}],["$","meta","8",{"name":"twitter:description","content":"Dillon Laird's Personal Website"}],["$","meta","9",{"name":"twitter:image","content":"http://localhost:3000/assets/blog/vision-agent/logo_dark.svg"}]]
-b:null
+<img loading="lazy" src="/assets/blog/vision-agent/screws_viz.png" alt="screws"></p>6:["$","div",null,{"className":"post","style":{"--a":"#8a3f2b"},"children":["$","main",null,{"children":[["$","div",null,{"className":"strip","style":{"backgroundImage":"url(/assets/art/monet-graystacks.jpg)","backgroundPosition":"50% 55%"}}],["$","div",null,{"className":"sheet","children":[["$","article",null,{"children":[["$","div",null,{"className":"head","children":[["$","h1",null,{"children":"VisionAgent: An Agentic Approach for Complex Visual Reasoning"}],["$","p",null,{"children":[["$","time",null,{"dateTime":"2025-03-20T20:24:07.322Z","children":"March 20, 2025"}],","," ",12," minute read"]}]]}],["$","div",null,{"className":"read","dangerouslySetInnerHTML":{"__html":"$e"}}]]}],["$","div",null,{"className":"next","children":[["$","p",null,{"children":"Read next"}],["$","$Lf",null,{"href":"/posts/physics-of-llms","children":"The Physics of Language Models"}]]}],["$","footer",null,{"children":["$","ul",null,{"className":"links","children":[["$","li","LinkedIn",{"children":["$","a",null,{"href":"https://linkedin.com/in/dillon-laird-5530305b","target":"_blank","rel":"noopener noreferrer","children":"LinkedIn"}]}],["$","li","GitHub",{"children":["$","a",null,{"href":"https://github.com/dillonalaird","target":"_blank","rel":"noopener noreferrer","children":"GitHub"}]}],["$","li","Threads",{"children":["$","a",null,{"href":"https://www.threads.net/@dillonlaird","target":"_blank","rel":"noopener noreferrer","children":"Threads"}]}],["$","li","X",{"children":["$","a",null,{"href":"https://twitter.com/DillonLaird","target":"_blank","rel":"noopener noreferrer","children":"X"}]}]]}]}]]}]]}]}]
+c:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+a:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"VisionAgent: An Agentic Approach for Complex Visual Reasoning | Dillon Laird"}],["$","meta","2",{"name":"description","content":"VisionAgent is a novel approach to solve complex visual reasoning tasks."}],["$","meta","3",{"property":"og:title","content":"VisionAgent: An Agentic Approach for Complex Visual Reasoning | Dillon Laird"}],["$","meta","4",{"property":"og:description","content":"VisionAgent is a novel approach to solve complex visual reasoning tasks."}],["$","meta","5",{"property":"og:image","content":"https://dillonl.ai/assets/blog/vision-agent/logo_dark.svg"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"VisionAgent: An Agentic Approach for Complex Visual Reasoning | Dillon Laird"}],["$","meta","8",{"name":"twitter:description","content":"VisionAgent is a novel approach to solve complex visual reasoning tasks."}],["$","meta","9",{"name":"twitter:image","content":"https://dillonl.ai/assets/blog/vision-agent/logo_dark.svg"}]]
+8:null
